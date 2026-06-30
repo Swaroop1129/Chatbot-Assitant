@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NSRIT - Nadimpalli Satyanarayana Raju Institute of Technology</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{--navy:#1a2756;--blue:#1e40af;--gold:#f59e0b;--gray:#f3f4f6;--green:#059669;}
+body{font-family:'Inter',sans-serif;color:#111827;}
+.topbar{background:var(--navy);color:#fff;padding:7px 0;font-size:12px;}
+.topbar .inner{max-width:1200px;margin:auto;padding:0 20px;display:flex;justify-content:space-between;}
+.topbar a{color:#cbd5e1;text-decoration:none;margin-left:14px;}
+.topbar a:hover{color:var(--gold);}
+header{background:#fff;box-shadow:0 2px 12px rgba(0,0,0,0.1);position:sticky;top:0;z-index:100;}
+.header-inner{max-width:1200px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;}
+.logo-area{display:flex;align-items:center;gap:14px;}
+.logo-circle{width:66px;height:66px;background:linear-gradient(135deg,var(--navy),var(--blue));border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:700;font-size:20px;}
+.logo-text h1{font-size:20px;font-weight:700;color:var(--navy);font-family:'Merriweather',serif;}
+.logo-text p{font-size:11px;color:#6b7280;}
+nav a{color:#374151;text-decoration:none;padding:8px 12px;font-size:13px;font-weight:500;border-radius:4px;transition:all 0.2s;}
+nav a:hover{background:var(--navy);color:#fff;}
+.btn-apply{background:linear-gradient(135deg,var(--gold),#d97706)!important;color:var(--navy)!important;font-weight:700!important;padding:9px 20px!important;border-radius:6px!important;}
+.hero{height:520px;overflow:hidden;position:relative;}
+.slide{position:absolute;width:100%;height:100%;display:flex;align-items:center;justify-content:center;transition:opacity 1s;}
+.slide:nth-child(1){background:linear-gradient(135deg,#0f1f5c,#1e40af,#0891b2);opacity:1;}
+.slide:nth-child(2){background:linear-gradient(135deg,#134e4a,#0f766e,#1e40af);opacity:0;}
+.slide:nth-child(3){background:linear-gradient(135deg,#3730a3,#1e40af,#7c3aed);opacity:0;}
+.hero-content{text-align:center;color:#fff;max-width:800px;padding:0 20px;}
+.hero-content h2{font-family:'Merriweather',serif;font-size:44px;line-height:1.2;margin-bottom:16px;text-shadow:0 2px 12px rgba(0,0,0,0.4);}
+.hero-content p{font-size:18px;opacity:0.9;margin-bottom:28px;}
+.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+.hero-btns a{padding:13px 28px;border-radius:8px;font-weight:600;text-decoration:none;font-size:15px;transition:all 0.3s;}
+.btn-p{background:var(--gold);color:var(--navy);}
+.btn-p:hover{background:#d97706;transform:translateY(-2px);}
+.btn-o{border:2px solid rgba(255,255,255,0.8);color:#fff;}
+.btn-o:hover{background:#fff;color:var(--navy);transform:translateY(-2px);}
+.hero-dots{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);display:flex;gap:8px;}
+.dot{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.4);cursor:pointer;transition:all 0.3s;}
+.dot.active{background:#fff;width:28px;border-radius:5px;}
+.marquee-bar{background:linear-gradient(90deg,var(--gold),#d97706);padding:9px 0;overflow:hidden;}
+.marquee-inner{display:flex;animation:marquee 30s linear infinite;white-space:nowrap;}
+.marquee-inner span{color:var(--navy);font-weight:600;font-size:13px;padding:0 40px;}
+@keyframes marquee{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+.stats{background:linear-gradient(135deg,var(--navy),#1e3a8a);padding:44px 20px;}
+.stats-inner{max-width:1200px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center;}
+.stat-item{color:#fff;padding:20px;border-radius:10px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);transition:transform 0.3s;}
+.stat-item:hover{transform:translateY(-4px);}
+.stat-num{font-size:46px;font-weight:700;color:var(--gold);font-family:'Merriweather',serif;line-height:1;}
+.stat-label{font-size:13px;color:#cbd5e1;margin-top:6px;}
+.section{padding:70px 20px;}
+.section-inner{max-width:1200px;margin:auto;}
+.section-title{text-align:center;margin-bottom:48px;}
+.section-title h2{font-family:'Merriweather',serif;font-size:32px;color:var(--navy);margin-bottom:8px;}
+.section-title p{color:#6b7280;font-size:15px;}
+.title-line{width:60px;height:4px;background:linear-gradient(90deg,var(--gold),#d97706);margin:14px auto 0;border-radius:2px;}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;}
+.about-img{background:linear-gradient(135deg,var(--navy),var(--blue));border-radius:16px;height:340px;display:flex;align-items:center;justify-content:center;font-size:90px;box-shadow:0 20px 40px rgba(26,39,86,0.2);}
+.about-text h3{font-family:'Merriweather',serif;font-size:24px;color:var(--navy);margin-bottom:16px;}
+.about-text p{color:#4b5563;line-height:1.9;margin-bottom:12px;font-size:15px;}
+.about-badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;}
+.badge{background:linear-gradient(135deg,#eff6ff,#dbeafe);color:var(--navy);padding:7px 16px;border-radius:20px;font-size:12px;font-weight:600;border-left:3px solid var(--gold);}
+.dept-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.dept-card{background:#fff;border:2px solid #e5e7eb;border-radius:14px;padding:26px;transition:all 0.3s;cursor:pointer;position:relative;overflow:hidden;}
+.dept-card::before{content:'';position:absolute;top:0;left:0;width:4px;height:100%;background:linear-gradient(180deg,var(--gold),var(--blue));}
+.dept-card:hover{border-color:var(--blue);box-shadow:0 12px 32px rgba(30,64,175,0.15);transform:translateY(-6px);}
+.dept-icon{font-size:40px;margin-bottom:14px;}
+.dept-card h3{font-size:16px;font-weight:700;color:var(--navy);margin-bottom:8px;}
+.dept-card p{font-size:13px;color:#6b7280;line-height:1.7;}
+.dept-card .seats{font-size:12px;color:var(--green);font-weight:600;margin-top:10px;}
+.dept-card .view-btn{margin-top:14px;background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;border:none;padding:9px 18px;border-radius:6px;font-size:12px;font-weight:600;cursor:pointer;width:100%;transition:all 0.2s;}
+.dept-card .view-btn:hover{opacity:0.9;transform:translateY(-1px);}
+
+/* DEPT MODAL */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.65);z-index:500;backdrop-filter:blur(4px);align-items:center;justify-content:center;}
+.modal-overlay.open{display:flex;}
+.modal{background:#fff;border-radius:16px;max-width:820px;width:92%;max-height:88vh;overflow-y:auto;box-shadow:0 24px 60px rgba(0,0,0,0.3);}
+.modal-header{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;padding:22px 28px;border-radius:16px 16px 0 0;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10;}
+.modal-header h2{font-family:'Merriweather',serif;font-size:20px;}
+.modal-close{background:rgba(255,255,255,0.2);border:none;color:#fff;width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:18px;transition:background 0.2s;}
+.modal-close:hover{background:rgba(255,255,255,0.35);}
+.modal-body{padding:28px;}
+.modal-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:28px;}
+.modal-stat{text-align:center;background:var(--gray);border-radius:10px;padding:16px;}
+.modal-stat .num{font-size:28px;font-weight:700;color:var(--navy);font-family:'Merriweather',serif;}
+.modal-stat .lbl{font-size:12px;color:#6b7280;margin-top:4px;}
+.faculty-section-title{font-size:17px;font-weight:700;color:var(--navy);margin-bottom:16px;padding-bottom:10px;border-bottom:2px solid var(--gold);}
+.faculty-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;}
+.faculty-card{background:linear-gradient(135deg,#f8faff,#eff6ff);border:1px solid #dbeafe;border-radius:12px;padding:16px;display:flex;gap:14px;align-items:center;cursor:pointer;transition:all 0.25s;}
+.faculty-card:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(30,64,175,0.15);border-color:var(--blue);}
+.faculty-avatar{width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--blue));display:flex;align-items:center;justify-content:center;color:var(--gold);font-weight:700;font-size:18px;flex-shrink:0;}
+.faculty-info h4{font-size:14px;font-weight:700;color:var(--navy);}
+.faculty-info .role{font-size:12px;color:var(--blue);font-weight:600;margin:2px 0;}
+.faculty-info .exp{font-size:11px;color:#6b7280;}
+.faculty-info .qual{font-size:11px;color:var(--green);font-weight:500;margin-top:2px;}
+.click-hint{font-size:11px;color:#9ca3af;margin-top:4px;font-style:italic;}
+
+/* FACULTY DETAIL MODAL */
+.fdetail-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.75);z-index:600;backdrop-filter:blur(6px);align-items:center;justify-content:center;}
+.fdetail-overlay.open{display:flex;}
+.fdetail-modal{background:#fff;border-radius:18px;max-width:620px;width:92%;max-height:90vh;overflow-y:auto;box-shadow:0 28px 70px rgba(0,0,0,0.35);}
+.fdetail-header{background:linear-gradient(135deg,var(--navy),var(--blue));padding:28px;border-radius:18px 18px 0 0;display:flex;gap:20px;align-items:center;position:sticky;top:0;}
+.fdetail-avatar{width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,var(--gold),#d97706);display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:700;color:var(--navy);flex-shrink:0;border:3px solid rgba(255,255,255,0.3);}
+.fdetail-hinfo h2{font-size:20px;font-weight:700;color:#fff;font-family:'Merriweather',serif;}
+.fdetail-hinfo .role{font-size:13px;color:var(--gold);font-weight:600;margin-top:4px;}
+.fdetail-hinfo .dept{font-size:12px;color:rgba(255,255,255,0.7);margin-top:3px;}
+.fdetail-close{position:absolute;top:16px;right:16px;background:rgba(255,255,255,0.2);border:none;color:#fff;width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:18px;transition:background 0.2s;}
+.fdetail-close:hover{background:rgba(255,255,255,0.35);}
+.fdetail-body{padding:28px;}
+.fdetail-section{margin-bottom:24px;}
+.fdetail-section h3{font-size:14px;font-weight:700;color:var(--navy);margin-bottom:12px;padding-bottom:8px;border-bottom:2px solid #e5e7eb;display:flex;align-items:center;gap:6px;}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.info-item{background:var(--gray);border-radius:8px;padding:12px;border-left:3px solid var(--gold);}
+.info-item .label{font-size:11px;color:#9ca3af;font-weight:600;text-transform:uppercase;letter-spacing:0.5px;}
+.info-item .value{font-size:13px;font-weight:600;color:var(--navy);margin-top:3px;}
+.subjects-list{display:flex;flex-wrap:wrap;gap:8px;}
+.subject-tag{background:linear-gradient(135deg,#eff6ff,#dbeafe);color:var(--blue);padding:6px 14px;border-radius:20px;font-size:12px;font-weight:600;border:1px solid #bfdbfe;}
+.pub-item{background:var(--gray);border-radius:8px;padding:12px 14px;margin-bottom:8px;font-size:13px;color:#374151;border-left:3px solid var(--blue);line-height:1.6;}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.contact-item{display:flex;align-items:center;gap:8px;font-size:13px;color:#374151;background:var(--gray);padding:10px 14px;border-radius:8px;}
+
+/* REST OF PAGE */
+.announce-section{background:var(--gray);}
+.announce-grid{display:grid;grid-template-columns:2fr 1fr;gap:28px;}
+.announce-box{background:#fff;border-radius:14px;padding:26px;box-shadow:0 4px 16px rgba(0,0,0,0.06);}
+.announce-box h3{font-size:16px;font-weight:700;color:var(--navy);margin-bottom:18px;padding-bottom:10px;border-bottom:3px solid var(--gold);}
+.announce-item{padding:12px 0;border-bottom:1px solid #f3f4f6;display:flex;gap:12px;align-items:flex-start;}
+.announce-date{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;padding:5px 9px;border-radius:6px;font-size:10px;font-weight:700;white-space:nowrap;}
+.announce-text{font-size:13px;color:#374151;line-height:1.6;}
+.announce-text a{color:var(--blue);text-decoration:none;font-weight:500;}
+.new-tag{background:#ef4444;color:#fff;font-size:9px;padding:2px 6px;border-radius:3px;margin-left:6px;font-weight:700;}
+.event-item{padding:13px 0;border-bottom:1px solid #f3f4f6;}
+.event-date-box{display:flex;gap:12px;align-items:center;}
+.event-cal{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;width:48px;text-align:center;border-radius:8px;padding:6px;flex-shrink:0;}
+.event-cal .day{font-size:22px;font-weight:700;line-height:1;}
+.event-cal .mon{font-size:10px;color:var(--gold);font-weight:600;}
+.event-info h4{font-size:13px;font-weight:600;color:var(--navy);}
+.event-info p{font-size:11px;color:#9ca3af;margin-top:2px;}
+.facilities-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+.facility-card{background:linear-gradient(135deg,var(--navy),#1e3a8a);color:#fff;border-radius:14px;padding:24px;text-align:center;transition:all 0.3s;}
+.facility-card:hover{transform:translateY(-6px);box-shadow:0 16px 32px rgba(26,39,86,0.3);}
+.facility-card .icon{font-size:36px;margin-bottom:12px;}
+.facility-card h4{font-size:14px;font-weight:700;margin-bottom:4px;}
+.facility-card p{font-size:12px;color:#94a3b8;line-height:1.5;}
+footer{background:#0f172a;color:#94a3b8;padding:56px 20px 24px;}
+.footer-inner{max-width:1200px;margin:auto;}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px;}
+.footer-brand h3{color:#fff;font-family:'Merriweather',serif;font-size:20px;margin-bottom:12px;}
+.footer-brand p{font-size:13px;line-height:1.9;}
+.footer-col h4{color:#fff;font-size:14px;font-weight:600;margin-bottom:14px;padding-bottom:8px;position:relative;}
+.footer-col h4::after{content:'';position:absolute;bottom:0;left:0;width:30px;height:2px;background:var(--gold);}
+.footer-col a{display:block;color:#94a3b8;text-decoration:none;font-size:13px;margin-bottom:9px;transition:color 0.2s;padding-left:12px;position:relative;}
+.footer-col a::before{content:'›';position:absolute;left:0;color:var(--gold);}
+.footer-col a:hover{color:var(--gold);}
+.footer-bottom{border-top:1px solid #1e293b;padding-top:20px;text-align:center;font-size:12px;}
+#chat-bubble{position:fixed;bottom:28px;right:28px;width:58px;height:58px;background:linear-gradient(135deg,var(--blue),#1d4ed8);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 20px rgba(30,64,175,0.5);z-index:9999;font-size:26px;animation:bounce 3s infinite;}
+@keyframes bounce{0%,100%{transform:translateY(0);}50%{transform:translateY(-6px);}}
+#chat-bubble:hover{animation:none;transform:scale(1.1);}
+#chat-box{display:none;position:fixed;bottom:96px;right:28px;width:350px;height:460px;background:#fff;border-radius:16px;box-shadow:0 16px 48px rgba(0,0,0,0.2);z-index:9999;flex-direction:column;overflow:hidden;border:1px solid #e5e7eb;}
+#chat-box-header{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;}
+.chat-hinfo{display:flex;align-items:center;gap:10px;}
+.chat-av{width:36px;height:36px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;}
+.online{width:8px;height:8px;background:#4ade80;border-radius:50%;display:inline-block;margin-left:6px;animation:blink 1.5s infinite;}
+@keyframes blink{0%,100%{opacity:1;}50%{opacity:0.3;}}
+#chat-close-btn{background:rgba(255,255,255,0.15);border:none;color:#fff;width:28px;height:28px;border-radius:50%;cursor:pointer;font-size:16px;}
+#chat-messages{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;background:#f8faff;}
+.cmsg{padding:10px 14px;border-radius:12px;max-width:82%;font-size:13px;line-height:1.6;}
+.cmsg.user{background:linear-gradient(135deg,var(--blue),#1d4ed8);color:#fff;align-self:flex-end;border-radius:12px 12px 2px 12px;}
+.cmsg.bot{background:#fff;color:#111;align-self:flex-start;border-radius:12px 12px 12px 2px;box-shadow:0 2px 8px rgba(0,0,0,0.08);}
+.typing-indicator{display:flex;gap:4px;align-items:center;padding:10px 14px;background:#fff;border-radius:12px;align-self:flex-start;box-shadow:0 2px 8px rgba(0,0,0,0.08);}
+.typing-indicator span{width:8px;height:8px;background:#94a3b8;border-radius:50%;animation:typing 1.2s infinite;}
+.typing-indicator span:nth-child(2){animation-delay:0.2s;}
+.typing-indicator span:nth-child(3){animation-delay:0.4s;}
+@keyframes typing{0%,100%{transform:translateY(0);}50%{transform:translateY(-4px);}}
+#chat-form{display:flex;border-top:1px solid #e5e7eb;background:#fff;}
+#chat-input{flex:1;border:none;padding:13px;font-size:13px;outline:none;}
+#chat-send{background:linear-gradient(135deg,var(--blue),#1d4ed8);color:#fff;border:none;padding:0 18px;cursor:pointer;font-size:16px;}
+@media(max-width:768px){.stats-inner,.dept-grid,.announce-grid,.facilities-grid,.footer-grid,.info-grid,.contact-grid,.faculty-grid{grid-template-columns:1fr 1fr;} .about-grid{grid-template-columns:1fr;} .hero-content h2{font-size:26px;} nav{display:none;}}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="inner"><span>📍 Sontyam, Visakhapatnam, Andhra Pradesh - 531173</span><div><a href="#">📞 0891-2587777</a><a href="#">✉ info@nsrit.edu.in</a><a href="#">Alumni</a><a href="#">NAAC</a><a href="#">NIRF</a></div></div></div>
+
+<header>
+  <div class="header-inner">
+    <div class="logo-area">
+      <div class="logo-circle">NS</div>
+      <div class="logo-text"><h1>NSRIT</h1><p>Nadimpalli Satyanarayana Raju Institute of Technology</p><p style="font-size:10px;color:#9ca3af;">Autonomous | Affiliated to JNTUGV | NAAC Accredited</p></div>
+    </div>
+    <nav>
+      <a href="#">Home</a><a href="#">About</a><a href="#">Academics</a><a href="#">Admissions</a><a href="#">Research</a><a href="#">Placements</a><a href="#">Contact</a>
+      <a href="#" class="btn-apply">Apply Now</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="slide"><div class="hero-content"><h2>Shaping Engineers,<br>Building the Future</h2><p>Quality Technical Education since 2008 — Autonomous Institution affiliated to JNTUGV</p><div class="hero-btns"><a href="#" class="btn-p">Explore Admissions</a><a href="#" class="btn-o">Know More</a></div></div></div>
+  <div class="slide"><div class="hero-content"><h2>World-Class Research<br>& Innovation Hub</h2><p>State-of-the-art labs, industry partnerships and a culture of innovation</p><div class="hero-btns"><a href="#" class="btn-p">Research Centers</a><a href="#" class="btn-o">Publications</a></div></div></div>
+  <div class="slide"><div class="hero-content"><h2>Placements at Top<br>Companies Worldwide</h2><p>95%+ placement record with leading MNCs and startups</p><div class="hero-btns"><a href="#" class="btn-p">Placement Stats</a><a href="#" class="btn-o">Our Recruiters</a></div></div></div>
+  <div class="hero-dots"><div class="dot active" onclick="goSlide(0)"></div><div class="dot" onclick="goSlide(1)"></div><div class="dot" onclick="goSlide(2)"></div></div>
+</div>
+
+<div class="marquee-bar"><div class="marquee-inner"><span>🎓 Admissions Open 2024-25</span><span>🏆 NAAC Accredited</span><span>💼 500+ Students Placed</span><span>🔬 New Research Center</span><span>📢 NBA Accreditation for CSE, ECE, EEE</span><span>🎓 Admissions Open 2024-25</span><span>🏆 NAAC Accredited</span><span>💼 500+ Students Placed</span><span>🔬 New Research Center</span><span>📢 NBA Accreditation for CSE, ECE, EEE</span></div></div>
+
+<div class="stats"><div class="stats-inner">
+  <div class="stat-item"><div class="stat-num">15+</div><div class="stat-label">Years of Excellence</div></div>
+  <div class="stat-item"><div class="stat-num">5000+</div><div class="stat-label">Students Enrolled</div></div>
+  <div class="stat-item"><div class="stat-num">200+</div><div class="stat-label">Faculty Members</div></div>
+  <div class="stat-item"><div class="stat-num">95%</div><div class="stat-label">Placement Rate</div></div>
+</div></div>
+
+<div class="section"><div class="section-inner">
+  <div class="section-title"><h2>About NSRIT</h2><div class="title-line"></div></div>
+  <div class="about-grid">
+    <div class="about-img">🏛️</div>
+    <div class="about-text">
+      <h3>A Legacy of Quality Technical Education</h3>
+      <p>NSRIT was established in 2008 with a vision to provide quality technical education and create competent engineers who contribute to society and the nation.</p>
+      <p>Located in Sontyam, Visakhapatnam, NSRIT is an Autonomous Institution affiliated to JNTUGV, accredited by NAAC with NBA accreditation for multiple departments.</p>
+      <p>With state-of-the-art infrastructure, experienced faculty, and strong industry connections, NSRIT produces industry-ready graduates every year.</p>
+      <div class="about-badges"><span class="badge">NAAC Accredited</span><span class="badge">NBA Accredited</span><span class="badge">Autonomous</span><span class="badge">JNTUGV Affiliated</span><span class="badge">NIRF Ranked</span></div>
+    </div>
+  </div>
+</div></div>
+
+<div class="section" style="background:var(--gray);padding:70px 20px;"><div class="section-inner">
+  <div class="section-title"><h2>Our Departments</h2><p>Click any department to view faculty — then click any faculty member for full profile</p><div class="title-line"></div></div>
+  <div class="dept-grid">
+    <div class="dept-card" onclick="openDept('cse')"><div class="dept-icon">💻</div><h3>Computer Science & Engineering</h3><p>AI, ML, Data Science, Cloud Computing, Cybersecurity and cutting-edge specializations.</p><div class="seats">✅ 120 Seats | 4 Years | NBA Accredited</div><button class="view-btn">View Faculty & Details →</button></div>
+    <div class="dept-card" onclick="openDept('ece')"><div class="dept-icon">📡</div><h3>Electronics & Communication</h3><p>VLSI, Embedded Systems, Signal Processing, IoT and wireless communication systems.</p><div class="seats">✅ 60 Seats | 4 Years | NBA Accredited</div><button class="view-btn">View Faculty & Details →</button></div>
+    <div class="dept-card" onclick="openDept('eee')"><div class="dept-icon">⚡</div><h3>Electrical & Electronics</h3><p>Power systems, control engineering, renewable energy and smart grid technologies.</p><div class="seats">✅ 60 Seats | 4 Years | NBA Accredited</div><button class="view-btn">View Faculty & Details →</button></div>
+    <div class="dept-card" onclick="openDept('mech')"><div class="dept-icon">⚙️</div><h3>Mechanical Engineering</h3><p>Design, manufacturing, thermal engineering, robotics and automation systems.</p><div class="seats">✅ 60 Seats | 4 Years</div><button class="view-btn">View Faculty & Details →</button></div>
+    <div class="dept-card" onclick="openDept('civil')"><div class="dept-icon">🏗️</div><h3>Civil Engineering</h3><p>Structural, environmental engineering, transportation and urban planning.</p><div class="seats">✅ 60 Seats | 4 Years</div><button class="view-btn">View Faculty & Details →</button></div>
+    <div class="dept-card" onclick="openDept('it')"><div class="dept-icon">🧪</div><h3>Information Technology</h3><p>Web technologies, software engineering, database management and network security.</p><div class="seats">✅ 60 Seats | 4 Years</div><button class="view-btn">View Faculty & Details →</button></div>
+  </div>
+</div></div>
+
+<!-- DEPT MODAL -->
+<div class="modal-overlay" id="deptModal" onclick="closeDeptIfBg(event)">
+  <div class="modal">
+    <div class="modal-header"><h2 id="modal-title"></h2><button class="modal-close" onclick="closeDept()">✕</button></div>
+    <div class="modal-body">
+      <div class="modal-stats" id="modal-stats"></div>
+      <div class="faculty-section-title">👨‍🏫 Faculty Members — Click any faculty for full profile</div>
+      <div class="faculty-grid" id="modal-faculty"></div>
+    </div>
+  </div>
+</div>
+
+<!-- FACULTY DETAIL MODAL -->
+<div class="fdetail-overlay" id="fdetailModal" onclick="closeFdetailIfBg(event)">
+  <div class="fdetail-modal" style="position:relative;">
+    <button class="fdetail-close" onclick="closeFdetail()">✕</button>
+    <div class="fdetail-header">
+      <div class="fdetail-avatar" id="fd-avatar"></div>
+      <div class="fdetail-hinfo">
+        <h2 id="fd-name"></h2>
+        <div class="role" id="fd-role"></div>
+        <div class="dept" id="fd-dept"></div>
+      </div>
+    </div>
+    <div class="fdetail-body">
+      <div class="fdetail-section">
+        <h3>📋 Personal Information</h3>
+        <div class="info-grid" id="fd-info"></div>
+      </div>
+      <div class="fdetail-section">
+        <h3>📚 Subjects Taught</h3>
+        <div class="subjects-list" id="fd-subjects"></div>
+      </div>
+      <div class="fdetail-section">
+        <h3>📝 Research & Publications</h3>
+        <div id="fd-pubs"></div>
+      </div>
+      <div class="fdetail-section">
+        <h3>📞 Contact Details</h3>
+        <div class="contact-grid" id="fd-contact"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section announce-section"><div class="section-inner">
+  <div class="announce-grid">
+    <div class="announce-box">
+      <h3>📢 Announcements</h3>
+      <div class="announce-item"><span class="announce-date">15 Jun</span><div class="announce-text">B.Tech Admissions 2024-25 are now open. Apply before 30th July 2024. <a href="#">Click here</a><span class="new-tag">NEW</span></div></div>
+      <div class="announce-item"><span class="announce-date">10 Jun</span><div class="announce-text">Examination timetable for III Year B.Tech (R20) II Semester published. <a href="#">Download</a><span class="new-tag">NEW</span></div></div>
+      <div class="announce-item"><span class="announce-date">05 Jun</span><div class="announce-text">Campus Recruitment Drive by TCS on 20th June 2024. Eligible students register. <a href="#">Register</a></div></div>
+      <div class="announce-item"><span class="announce-date">01 Jun</span><div class="announce-text">NSRIT ranked among Top 200 Engineering Colleges in India — NIRF 2024. <a href="#">View Report</a></div></div>
+      <div class="announce-item"><span class="announce-date">28 May</span><div class="announce-text">PhD admissions open for 2024-25 academic year. Last date: 15th July 2024.</div></div>
+    </div>
+    <div class="announce-box">
+      <h3>📅 Events</h3>
+      <div class="event-item"><div class="event-date-box"><div class="event-cal"><div class="day">20</div><div class="mon">JUN</div></div><div class="event-info"><h4>TCS Campus Drive</h4><p>Placement Cell | 9:00 AM</p></div></div></div>
+      <div class="event-item"><div class="event-date-box"><div class="event-cal"><div class="day">25</div><div class="mon">JUN</div></div><div class="event-info"><h4>Tech Fest 2024</h4><p>Main Auditorium | 10:00 AM</p></div></div></div>
+      <div class="event-item"><div class="event-date-box"><div class="event-cal"><div class="day">01</div><div class="mon">JUL</div></div><div class="event-info"><h4>Faculty Development Program</h4><p>Seminar Hall | 9:30 AM</p></div></div></div>
+      <div class="event-item"><div class="event-date-box"><div class="event-cal"><div class="day">10</div><div class="mon">JUL</div></div><div class="event-info"><h4>Research Paper Presentation</h4><p>CSE Dept | 11:00 AM</p></div></div></div>
+    </div>
+  </div>
+</div></div>
+
+<div class="section"><div class="section-inner">
+  <div class="section-title"><h2>Campus Facilities</h2><p>World-class infrastructure for a complete learning experience</p><div class="title-line"></div></div>
+  <div class="facilities-grid">
+    <div class="facility-card"><div class="icon">🔬</div><h4>Research Labs</h4><p>Advanced research facilities with latest equipment</p></div>
+    <div class="facility-card"><div class="icon">📚</div><h4>Central Library</h4><p>50,000+ books & digital e-resources</p></div>
+    <div class="facility-card"><div class="icon">🏋️</div><h4>Sports Complex</h4><p>Indoor & outdoor sports facilities</p></div>
+    <div class="facility-card"><div class="icon">🍽️</div><h4>Cafeteria</h4><p>Hygienic & nutritious food facility</p></div>
+    <div class="facility-card"><div class="icon">🏠</div><h4>Hostels</h4><p>Separate boys & girls hostels</p></div>
+    <div class="facility-card"><div class="icon">🚌</div><h4>Transport</h4><p>Bus facility across the city</p></div>
+    <div class="facility-card"><div class="icon">🏥</div><h4>Medical Center</h4><p>24/7 healthcare support on campus</p></div>
+    <div class="facility-card"><div class="icon">📶</div><h4>Wi-Fi Campus</h4><p>High-speed internet access everywhere</p></div>
+  </div>
+</div></div>
+
+<footer><div class="footer-inner">
+  <div class="footer-grid">
+    <div class="footer-brand"><h3>NSRIT</h3><p>Nadimpalli Satyanarayana Raju Institute of Technology<br>Sontyam, Visakhapatnam - 531173<br>Andhra Pradesh, India<br><br>📞 0891-2587777<br>✉ info@nsrit.edu.in</p></div>
+    <div class="footer-col"><h4>Quick Links</h4><a href="#">About Us</a><a href="#">Admissions</a><a href="#">Departments</a><a href="#">Research</a><a href="#">Placements</a><a href="#">Contact</a></div>
+    <div class="footer-col"><h4>Academics</h4><a href="#">B.Tech Programs</a><a href="#">M.Tech Programs</a><a href="#">PhD Programs</a><a href="#">Syllabus</a><a href="#">Academic Calendar</a><a href="#">Results</a></div>
+    <div class="footer-col"><h4>Student Zone</h4><a href="#">Student Login</a><a href="#">Exam Cell</a><a href="#">Scholarships</a><a href="#">Anti-Ragging</a><a href="#">Grievance Cell</a><a href="#">IQAC</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2024 NSRIT - Nadimpalli Satyanarayana Raju Institute of Technology. All Rights Reserved.</p></div>
+</div></footer>
+
+<div id="chat-bubble" onclick="toggleChat()">💬</div>
+<div id="chat-box">
+  <div id="chat-box-header">
+    <div class="chat-hinfo"><div class="chat-av">🎓</div><div><div style="font-size:14px;font-weight:700;">NSRIT Assistant</div><div style="font-size:11px;opacity:0.8;">Online <span class="online"></span></div></div></div>
+    <button id="chat-close-btn" onclick="toggleChat()">✕</button>
+  </div>
+  <div id="chat-messages"><div class="cmsg bot">👋 Hi! I'm the NSRIT Assistant. Ask me about admissions, departments, faculty, placements or anything about NSRIT!</div></div>
+  <div id="chat-form"><input id="chat-input" type="text" placeholder="Ask about NSRIT..." onkeydown="if(event.key==='Enter')sendChat()"/><button id="chat-send" onclick="sendChat()">➤</button></div>
+</div>
+
+<script>
+let depts = {};
+let deptsReady = loadDepts();
+
+async function loadDepts(){
+  const res = await fetch('/data.json');
+  const data = await res.json();
+  depts = data.departments;
+}
+
+let currentDept = null;
+
+async function openDept(key){
+  await deptsReady;
+  currentDept = key;
+  const d = depts[key];
+  const stats = [
+    {num: d.intake, lbl: 'Intake'},
+    {num: d.faculty_count, lbl: 'Faculty'},
+    {num: d.placement, lbl: 'Placement'}
+  ];
+  document.getElementById('modal-title').textContent = d.title;
+  document.getElementById('modal-stats').innerHTML = stats.map(s=>`<div class="modal-stat"><div class="num">${s.num}</div><div class="lbl">${s.lbl}</div></div>`).join('');
+  document.getElementById('modal-faculty').innerHTML = d.faculty.map((f,i)=>`
+    <div class="faculty-card" onclick="openFaculty('${key}',${i})">
+      <div class="faculty-avatar">${f.name.split(' ').map(n=>n[0]).slice(0,2).join('')}</div>
+      <div class="faculty-info">
+        <h4>${f.name}</h4>
+        <div class="role">${f.role}</div>
+        <div class="exp">📅 ${f.exp} years experience</div>
+        <div class="qual">🎓 ${f.qual}</div>
+        <div class="click-hint">👆 Click to view full profile</div>
+      </div>
+    </div>`).join('');
+  document.getElementById('deptModal').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+
+function openFaculty(deptKey, idx){
+  const f = depts[deptKey].faculty[idx];
+  const d = depts[deptKey];
+  const initials = f.name.split(' ').map(n=>n[0]).slice(0,2).join('');
+  document.getElementById('fd-avatar').textContent = initials;
+  document.getElementById('fd-name').textContent = f.name;
+  document.getElementById('fd-role').textContent = f.role;
+  document.getElementById('fd-dept').textContent = d.dept + ' | NSRIT';
+  document.getElementById('fd-info').innerHTML = `
+    <div class="info-item"><div class="label">Date of Birth</div><div class="value">${f.dob}</div></div>
+    <div class="info-item"><div class="label">Qualification</div><div class="value">${f.qual}</div></div>
+    <div class="info-item"><div class="label">Experience</div><div class="value">${f.exp} Years</div></div>
+    <div class="info-item"><div class="label">Joined NSRIT</div><div class="value">${f.join}</div></div>
+    <div class="info-item" style="grid-column:span 2"><div class="label">Awards & Recognition</div><div class="value">${f.awards}</div></div>`;
+  document.getElementById('fd-subjects').innerHTML = f.subjects.map(s=>`<span class="subject-tag">${s}</span>`).join('');
+  document.getElementById('fd-pubs').innerHTML = f.pubs.map(p=>`<div class="pub-item">📄 ${p}</div>`).join('');
+  document.getElementById('fd-contact').innerHTML = `
+    <div class="contact-item">📧 ${f.email}</div>
+    <div class="contact-item">📞 ${f.phone}</div>
+    <div class="contact-item">🏢 NSRIT, Sontyam, Vizag</div>
+    <div class="contact-item">⏰ Mon-Sat, 9AM - 5PM</div>`;
+  document.getElementById('fdetailModal').classList.add('open');
+}
+
+function closeDept(){document.getElementById('deptModal').classList.remove('open');document.body.style.overflow='';}
+function closeDeptIfBg(e){if(e.target===document.getElementById('deptModal'))closeDept();}
+function closeFdetail(){document.getElementById('fdetailModal').classList.remove('open');}
+function closeFdetailIfBg(e){if(e.target===document.getElementById('fdetailModal'))closeFdetail();}
+
+// SLIDER
+let current=0;
+const slides=document.querySelectorAll('.slide');
+const dots=document.querySelectorAll('.dot');
+function goSlide(n){slides[current].style.opacity=0;dots[current].classList.remove('active');current=n;slides[current].style.opacity=1;dots[current].classList.add('active');}
+setInterval(()=>goSlide((current+1)%slides.length),4500);
+
+// CHATBOT
+let chatHistory=JSON.parse(localStorage.getItem('nsritChat')||'[]');
+function toggleChat(){const b=document.getElementById('chat-box');b.style.display=b.style.display==='none'?'flex':'none';}
+function renderChat(){
+  const el=document.getElementById('chat-messages');
+  el.innerHTML='<div class="cmsg bot">👋 Hi! I\'m the NSRIT Assistant. Ask me about admissions, departments, faculty, placements or anything about NSRIT!</div>';
+  chatHistory.forEach(m=>{const d=document.createElement('div');d.className='cmsg '+(m.role==='user'?'user':'bot');d.textContent=m.content;el.appendChild(d);});
+  el.scrollTop=el.scrollHeight;
+}
+async function sendChat(){
+  const input=document.getElementById('chat-input');
+  const text=input.value.trim();
+  if(!text)return;
+  chatHistory.push({role:'user',content:text});
+  input.value='';
+  renderChat();
+  const el=document.getElementById('chat-messages');
+  const t=document.createElement('div');t.className='typing-indicator';t.innerHTML='<span></span><span></span><span></span>';el.appendChild(t);el.scrollTop=el.scrollHeight;
+  try{
+    // No system prompt sent from here anymore - app.py builds it fresh from
+    // data.json on every request, so the chatbot always matches this website.
+    const res=await fetch('/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:chatHistory})});
+    const data=await res.json();
+    t.remove();
+    chatHistory.push({role:'assistant',content:data.reply||'Sorry, could not get a response.'});
+  }catch(e){t.remove();chatHistory.push({role:'assistant',content:'Error connecting to server.'});}
+  localStorage.setItem('nsritChat',JSON.stringify(chatHistory));
+  renderChat();
+}
+renderChat();
+</script>
+</body>
+</html>

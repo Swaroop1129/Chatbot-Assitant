@@ -1,0 +1,909 @@
+{
+  "general": {
+    "name": "Nadimpalli Satyanarayana Raju Institute of Technology (NSRIT)",
+    "location": "Sontyam, Visakhapatnam - 531173, Andhra Pradesh, India",
+    "established": "2008",
+    "phone": "0891-2587777",
+    "email": "info@nsrit.edu.in",
+    "affiliation": "Autonomous Institution affiliated to JNTUGV",
+    "accreditation": "NAAC Accredited, NBA Accredited (CSE, ECE, EEE), NIRF Ranked",
+    "students": "5000+",
+    "faculty_total": "200+",
+    "placement_rate": "95%",
+    "years_of_excellence": "15+",
+    "admissions_open": "2024-25",
+    "apply_before": "30th July 2024",
+    "phd_admissions": "Open, last date 15th July 2024",
+    "facilities": [
+      "Research Labs",
+      "Central Library (50,000+ books)",
+      "Sports Complex",
+      "Cafeteria",
+      "Hostels (Boys & Girls)",
+      "Transport",
+      "Medical Center (24/7)",
+      "Wi-Fi Campus"
+    ]
+  },
+  "departments": {
+    "cse": {
+      "title": "💻 Computer Science & Engineering",
+      "dept": "CSE Department",
+      "stats": [
+        {
+          "num": "120",
+          "lbl": "Intake"
+        },
+        {
+          "num": "18",
+          "lbl": "Faculty"
+        },
+        {
+          "num": "98%",
+          "lbl": "Placement"
+        }
+      ],
+      "faculty": [
+        {
+          "name": "Dr.k Ramesh Babu",
+          "role": "Professor & HOD",
+          "exp": "22",
+          "qual": "PhD - IIT Madras",
+          "dob": "12 Mar 1972",
+          "join": "01 Jul 2008",
+          "email": "ramesh.babu@nsrit.edu.in",
+          "phone": "9848012345",
+          "subjects": [
+            "Data Structures",
+            "Design & Analysis of Algorithms",
+            "Machine Learning",
+            "Compiler Design"
+          ],
+          "pubs": [
+            "Deep Learning approaches for Image Classification, IEEE Trans. 2022",
+            "Efficient Graph Algorithms for Social Networks, Springer 2021",
+            "Big Data Analytics using Hadoop Framework, Elsevier 2020"
+          ],
+          "awards": "Best Faculty Award 2021, NSRIT; Research Excellence Award 2019"
+        },
+        {
+          "name": "Dr. P. Lakshmi Devi",
+          "role": "Associate Professor",
+          "exp": "16",
+          "qual": "PhD - Andhra University",
+          "dob": "05 Aug 1978",
+          "join": "15 Jan 2012",
+          "email": "lakshmi.devi@nsrit.edu.in",
+          "phone": "9848023456",
+          "subjects": [
+            "Database Management Systems",
+            "Cloud Computing",
+            "Data Mining",
+            "Software Engineering"
+          ],
+          "pubs": [
+            "Cloud Security Challenges and Solutions, IEEE 2023",
+            "Efficient Query Processing in NoSQL Databases, ACM 2021"
+          ],
+          "awards": "Best Paper Award ICECCE 2020"
+        },
+        {
+          "name": "Mr. S. Venkata Rao",
+          "role": "Assistant Professor",
+          "exp": "10",
+          "qual": "M.Tech - NIT Warangal",
+          "dob": "22 Nov 1984",
+          "join": "10 Jun 2014",
+          "email": "venkata.rao@nsrit.edu.in",
+          "phone": "9848034567",
+          "subjects": [
+            "Operating Systems",
+            "Computer Networks",
+            "Web Technologies",
+            "Python Programming"
+          ],
+          "pubs": [
+            "Network Intrusion Detection using ML, IJCSIS 2022"
+          ],
+          "awards": "Best Teacher Award 2022, Student Feedback"
+        },
+        {
+          "name": "Mrs. T. Padmavathi",
+          "role": "Assistant Professor",
+          "exp": "8",
+          "qual": "M.Tech - JNTU Kakinada",
+          "dob": "17 Apr 1986",
+          "join": "01 Aug 2016",
+          "email": "padmavathi@nsrit.edu.in",
+          "phone": "9848045678",
+          "subjects": [
+            "Java Programming",
+            "Mobile Application Development",
+            "Software Testing",
+            "UI/UX Design"
+          ],
+          "pubs": [
+            "Android App Development for Healthcare, IJCSE 2021"
+          ],
+          "awards": "Innovation in Teaching Award 2021"
+        },
+        {
+          "name": "Dr. B. Srinivasa Rao",
+          "role": "Associate Professor",
+          "exp": "14",
+          "qual": "PhD - JNTUH Hyderabad",
+          "dob": "30 Sep 1980",
+          "join": "05 Mar 2010",
+          "email": "srinivasa.rao@nsrit.edu.in",
+          "phone": "9848056789",
+          "subjects": [
+            "Artificial Intelligence",
+            "Deep Learning",
+            "Natural Language Processing",
+            "Computer Vision"
+          ],
+          "pubs": [
+            "NLP based Sentiment Analysis for Social Media, Springer 2023",
+            "AI in Healthcare Diagnostics, Elsevier 2022",
+            "Transformer Models for Text Classification, IEEE 2021"
+          ],
+          "awards": "Research Grant from DST 2022; Best Research Paper ICCSP 2021"
+        },
+        {
+          "name": "Mr. G. Kiran Kumar",
+          "role": "Assistant Professor",
+          "exp": "6",
+          "qual": "M.Tech - VIT Vellore",
+          "dob": "08 Jan 1990",
+          "join": "01 Jul 2018",
+          "email": "kiran.kumar@nsrit.edu.in",
+          "phone": "9848067890",
+          "subjects": [
+            "Cybersecurity",
+            "Ethical Hacking",
+            "Blockchain Technology",
+            "Internet of Things"
+          ],
+          "pubs": [
+            "Blockchain for Secure Data Sharing in IoT, IEEE IoT Journal 2023"
+          ],
+          "awards": "Young Researcher Award 2023"
+        }
+      ],
+      "intake": "120",
+      "faculty_count": "18",
+      "placement": "98%",
+      "hod": "Dr. K. Ramesh Babu"
+    },
+    "ece": {
+      "title": "📡 Electronics & Communication Engineering",
+      "dept": "ECE Department",
+      "stats": [
+        {
+          "num": "60",
+          "lbl": "Intake"
+        },
+        {
+          "num": "14",
+          "lbl": "Faculty"
+        },
+        {
+          "num": "92%",
+          "lbl": "Placement"
+        }
+      ],
+      "faculty": [
+        {
+          "name": "Dr.V Suresh kumar ",
+          "role": "Professor & HOD",
+          "exp": "20",
+          "qual": "PhD - IIT Kharagpur",
+          "dob": "15 Jun 1974",
+          "join": "01 Aug 2008",
+          "email": "suresh.kumar@nsrit.edu.in",
+          "phone": "9849012345",
+          "subjects": [
+            "VLSI Design",
+            "Digital Signal Processing",
+            "Embedded Systems",
+            "Communication Theory"
+          ],
+          "pubs": [
+            "Low Power VLSI Design Techniques, IEEE TCAS 2022",
+            "Signal Processing for 5G Networks, Elsevier 2021"
+          ],
+          "awards": "Best Faculty Award 2020; Research Excellence 2019"
+        },
+        {
+          "name": "Mrs. R. Anitha",
+          "role": "Associate Professor",
+          "exp": "13",
+          "qual": "M.Tech - NIT Trichy",
+          "dob": "28 Feb 1981",
+          "join": "10 Jan 2011",
+          "email": "anitha.r@nsrit.edu.in",
+          "phone": "9849023456",
+          "subjects": [
+            "Analog Electronics",
+            "Microprocessors",
+            "Control Systems",
+            "MATLAB Programming"
+          ],
+          "pubs": [
+            "Adaptive Control Systems for Robotics, IJEE 2022"
+          ],
+          "awards": "Best Paper Award ICSP 2021"
+        },
+        {
+          "name": "Mr. D. Nagarjuna",
+          "role": "Assistant Professor",
+          "exp": "9",
+          "qual": "M.Tech - Andhra University",
+          "dob": "14 Oct 1985",
+          "join": "15 Jul 2015",
+          "email": "nagarjuna@nsrit.edu.in",
+          "phone": "9849034567",
+          "subjects": [
+            "Electromagnetic Theory",
+            "Antenna Design",
+            "Wireless Communications",
+            "RF Circuit Design"
+          ],
+          "pubs": [
+            "Antenna Array Design for Beamforming, IEEE AP 2022"
+          ],
+          "awards": "Best Teacher 2023 by Student Poll"
+        },
+        {
+          "name": "Dr. S. Satyavathi",
+          "role": "Associate Professor",
+          "exp": "15",
+          "qual": "PhD - JNTUA Anantapur",
+          "dob": "03 May 1979",
+          "join": "20 Mar 2009",
+          "email": "satyavathi@nsrit.edu.in",
+          "phone": "9849045678",
+          "subjects": [
+            "Digital Communications",
+            "Image Processing",
+            "Machine Learning for ECE",
+            "Optical Fiber Communications"
+          ],
+          "pubs": [
+            "Deep Learning for Image Compression, Springer 2022",
+            "Optical Network Optimization, Elsevier 2021"
+          ],
+          "awards": "DST Research Grant 2021"
+        },
+        {
+          "name": "Mr. P. Chandra Mohan",
+          "role": "Assistant Professor",
+          "exp": "7",
+          "qual": "M.Tech - JNTU Kakinada",
+          "dob": "19 Jul 1987",
+          "join": "01 Aug 2017",
+          "email": "chandra.mohan@nsrit.edu.in",
+          "phone": "9849056789",
+          "subjects": [
+            "IoT Systems",
+            "Microcontrollers",
+            "Sensor Networks",
+            "PCB Design"
+          ],
+          "pubs": [
+            "IoT Based Smart Agriculture, IJCSE 2023"
+          ],
+          "awards": "Innovation Award NSRIT 2022"
+        },
+        {
+          "name": "Mrs. K. Durga Bhavani",
+          "role": "Assistant Professor",
+          "exp": "5",
+          "qual": "M.Tech - Andhra University",
+          "dob": "25 Dec 1991",
+          "join": "01 Jul 2019",
+          "email": "durga.bhavani@nsrit.edu.in",
+          "phone": "9849067890",
+          "subjects": [
+            "Basic Electronics",
+            "Network Analysis",
+            "Digital Logic Design",
+            "Signals and Systems"
+          ],
+          "pubs": [
+            "Smart Grid Monitoring using IoT, IJEE 2023"
+          ],
+          "awards": "Best New Faculty Award 2020"
+        }
+      ],
+      "intake": "60",
+      "faculty_count": "14",
+      "placement": "92%",
+      "hod": "Dr. V. Suresh Kumar"
+    },
+    "eee": {
+      "title": "⚡ Electrical & Electronics Engineering",
+      "dept": "EEE Department",
+      "stats": [
+        {
+          "num": "60",
+          "lbl": "Intake"
+        },
+        {
+          "num": "12",
+          "lbl": "Faculty"
+        },
+        {
+          "num": "90%",
+          "lbl": "Placement"
+        }
+      ],
+      "faculty": [
+        {
+          "name": "Dr. N. Venkateswara Rao",
+          "role": "Professor & HOD",
+          "exp": "24",
+          "qual": "PhD - IIT Bombay",
+          "dob": "10 Jan 1970",
+          "join": "01 Jul 2008",
+          "email": "venkateswara.rao@nsrit.edu.in",
+          "phone": "9847012345",
+          "subjects": [
+            "Power Systems",
+            "High Voltage Engineering",
+            "Electrical Machines",
+            "Power Electronics"
+          ],
+          "pubs": [
+            "Renewable Energy Integration in Smart Grid, IEEE PE 2022",
+            "Power Quality Improvement using FACTS, Elsevier 2021"
+          ],
+          "awards": "Best Faculty Award NSRIT 2020; IEI Fellow 2019"
+        },
+        {
+          "name": "Mrs. M. Vijaya Lakshmi",
+          "role": "Associate Professor",
+          "exp": "14",
+          "qual": "M.Tech - NIT Warangal",
+          "dob": "22 Mar 1980",
+          "join": "15 Feb 2010",
+          "email": "vijaya.lakshmi@nsrit.edu.in",
+          "phone": "9847023456",
+          "subjects": [
+            "Control Systems",
+            "Electrical Drives",
+            "PLC Programming",
+            "Automation"
+          ],
+          "pubs": [
+            "Speed Control of BLDC Motor using Fuzzy Logic, IJPEE 2022"
+          ],
+          "awards": "Best Paper ICEPE 2021"
+        },
+        {
+          "name": "Mr. A. Ravi Shankar",
+          "role": "Assistant Professor",
+          "exp": "8",
+          "qual": "M.Tech - JNTUH Hyderabad",
+          "dob": "05 Aug 1986",
+          "join": "01 Jun 2016",
+          "email": "ravi.shankar@nsrit.edu.in",
+          "phone": "9847034567",
+          "subjects": [
+            "Circuit Theory",
+            "Electromagnetic Fields",
+            "Power Transmission",
+            "Switchgear"
+          ],
+          "pubs": [
+            "Smart Metering for Energy Management, IEEE 2022"
+          ],
+          "awards": "Best Teacher Award 2022"
+        },
+        {
+          "name": "Dr. C. Apparao",
+          "role": "Associate Professor",
+          "exp": "17",
+          "qual": "PhD - Andhra University",
+          "dob": "18 Nov 1977",
+          "join": "10 Aug 2007",
+          "email": "apparao@nsrit.edu.in",
+          "phone": "9847045678",
+          "subjects": [
+            "Solar Energy Systems",
+            "Wind Energy",
+            "Battery Storage",
+            "Energy Audit"
+          ],
+          "pubs": [
+            "Solar PV Optimization using MPPT, Elsevier 2023",
+            "Wind Turbine Control Systems, Springer 2021"
+          ],
+          "awards": "Research Grant MNRE 2022"
+        },
+        {
+          "name": "Mrs. L. Sridevi",
+          "role": "Assistant Professor",
+          "exp": "6",
+          "qual": "M.Tech - VIT Vellore",
+          "dob": "30 Jun 1988",
+          "join": "01 Aug 2018",
+          "email": "sridevi@nsrit.edu.in",
+          "phone": "9847056789",
+          "subjects": [
+            "Basic Electrical Engineering",
+            "Electronic Circuits",
+            "Measurements",
+            "MATLAB"
+          ],
+          "pubs": [
+            "Power Factor Correction Techniques, IJEE 2022"
+          ],
+          "awards": "Best New Faculty 2019"
+        },
+        {
+          "name": "Mr. T. Praveen Kumar",
+          "role": "Assistant Professor",
+          "exp": "4",
+          "qual": "M.Tech - JNTU Kakinada",
+          "dob": "14 Feb 1993",
+          "join": "01 Aug 2020",
+          "email": "praveen.kumar@nsrit.edu.in",
+          "phone": "9847067890",
+          "subjects": [
+            "Digital Electronics",
+            "Microcontrollers",
+            "Embedded Systems for EEE",
+            "IoT Applications"
+          ],
+          "pubs": [
+            "IoT Based Energy Monitoring, IJCSE 2023"
+          ],
+          "awards": "Young Innovator Award 2022"
+        }
+      ],
+      "intake": "60",
+      "faculty_count": "12",
+      "placement": "90%",
+      "hod": "Dr. N. Venkateswara Rao"
+    },
+    "mech": {
+      "title": "⚙️ Mechanical Engineering",
+      "dept": "Mechanical Dept",
+      "stats": [
+        {
+          "num": "60",
+          "lbl": "Intake"
+        },
+        {
+          "num": "13",
+          "lbl": "Faculty"
+        },
+        {
+          "num": "88%",
+          "lbl": "Placement"
+        }
+      ],
+      "faculty": [
+        {
+          "name": "Dr. T. Siva Rama Krishna",
+          "role": "Professor & HOD",
+          "exp": "21",
+          "qual": "PhD - IIT Delhi",
+          "dob": "20 Apr 1973",
+          "join": "01 Jul 2008",
+          "email": "srinivas.g@nsrit.edu.in",
+          "phone": "9846012345",
+          "subjects": [
+            "Manufacturing Technology",
+            "CAD/CAM",
+            "Finite Element Analysis",
+            "Robotics"
+          ],
+          "pubs": [
+            "Additive Manufacturing Process Optimization, Elsevier 2022",
+            "Robot Path Planning using AI, IEEE 2021"
+          ],
+          "awards": "Best Faculty 2021; ISTE Fellow"
+        },
+        {
+          "name": "Mr. B. Prasad Rao",
+          "role": "Associate Professor",
+          "exp": "15",
+          "qual": "M.Tech - NIT Rourkela",
+          "dob": "12 Sep 1979",
+          "join": "10 Jan 2009",
+          "email": "prasad.rao@nsrit.edu.in",
+          "phone": "9846023456",
+          "subjects": [
+            "Thermodynamics",
+            "Heat Transfer",
+            "Fluid Mechanics",
+            "IC Engines"
+          ],
+          "pubs": [
+            "Nanofluid Heat Transfer Enhancement, IJHMT 2022"
+          ],
+          "awards": "Best Paper ICTMM 2021"
+        },
+        {
+          "name": "Mrs. S. Kavitha",
+          "role": "Assistant Professor",
+          "exp": "9",
+          "qual": "M.Tech - Andhra University",
+          "dob": "08 Mar 1985",
+          "join": "15 Jul 2015",
+          "email": "kavitha.s@nsrit.edu.in",
+          "phone": "9846034567",
+          "subjects": [
+            "Strength of Materials",
+            "Machine Design",
+            "Vibrations",
+            "Metrology"
+          ],
+          "pubs": [
+            "Fatigue Analysis of Composite Materials, IJM 2022"
+          ],
+          "awards": "Best Teacher 2022"
+        },
+        {
+          "name": "Dr. P. Murali Krishna",
+          "role": "Associate Professor",
+          "exp": "13",
+          "qual": "PhD - JNTUH Hyderabad",
+          "dob": "25 Jan 1981",
+          "join": "05 Aug 2011",
+          "email": "murali.krishna@nsrit.edu.in",
+          "phone": "9846045678",
+          "subjects": [
+            "Operations Research",
+            "Industrial Engineering",
+            "Supply Chain",
+            "Lean Manufacturing"
+          ],
+          "pubs": [
+            "Lean Manufacturing for SMEs, Springer 2023",
+            "Supply Chain Optimization, Elsevier 2021"
+          ],
+          "awards": "Research Grant DST 2022"
+        },
+        {
+          "name": "Mr. K. Srikanth",
+          "role": "Assistant Professor",
+          "exp": "7",
+          "qual": "M.Tech - JNTUK Kakinada",
+          "dob": "17 Jun 1987",
+          "join": "01 Aug 2017",
+          "email": "srikanth.k@nsrit.edu.in",
+          "phone": "9846056789",
+          "subjects": [
+            "Automobile Engineering",
+            "Vehicle Dynamics",
+            "Engine Technology",
+            "EV Technology"
+          ],
+          "pubs": [
+            "Electric Vehicle Battery Optimization, IJAE 2023"
+          ],
+          "awards": "Innovation Award 2022"
+        },
+        {
+          "name": "Mrs. D. Swetha",
+          "role": "Assistant Professor",
+          "exp": "5",
+          "qual": "M.Tech - Andhra University",
+          "dob": "03 Dec 1991",
+          "join": "01 Jul 2019",
+          "email": "swetha.d@nsrit.edu.in",
+          "phone": "9846067890",
+          "subjects": [
+            "Engineering Drawing",
+            "Engineering Materials",
+            "Workshop Technology",
+            "3D Printing"
+          ],
+          "pubs": [
+            "3D Printed Composite Structures, IJME 2023"
+          ],
+          "awards": "Best New Faculty 2020"
+        }
+      ],
+      "intake": "60",
+      "faculty_count": "13",
+      "placement": "88%",
+      "hod": "Dr. G. Srinivas"
+    },
+    "civil": {
+      "title": "🏗️ Civil Engineering",
+      "dept": "Civil Dept",
+      "stats": [
+        {
+          "num": "60",
+          "lbl": "Intake"
+        },
+        {
+          "num": "11",
+          "lbl": "Faculty"
+        },
+        {
+          "num": "85%",
+          "lbl": "Placement"
+        }
+      ],
+      "faculty": [
+        {
+          "name": "DR. SWAROOP",
+          "role": "Professor & HOD",
+          "exp": "19",
+          "qual": "PhD - IIT Roorkee",
+          "dob": "08 Jul 1975",
+          "join": "01 Aug 2008",
+          "email": "venkata.ramana@nsrit.edu.in",
+          "phone": "9845012345",
+          "subjects": [
+            "Structural Analysis",
+            "RCC Design",
+            "Foundation Engineering",
+            "Advanced Concrete Technology"
+          ],
+          "pubs": [
+            "High Performance Concrete Mix Design, Elsevier 2022",
+            "Seismic Analysis of Buildings, Springer 2021"
+          ],
+          "awards": "Best Faculty 2020; ICI Fellow"
+        },
+        {
+          "name": "Mr. S. Bhaskar Rao",
+          "role": "Associate Professor",
+          "exp": "12",
+          "qual": "M.Tech - NIT Warangal",
+          "dob": "15 Oct 1982",
+          "join": "10 Mar 2012",
+          "email": "bhaskar.rao@nsrit.edu.in",
+          "phone": "9845023456",
+          "subjects": [
+            "Surveying",
+            "GIS and Remote Sensing",
+            "Highway Engineering",
+            "Transportation Planning"
+          ],
+          "pubs": [
+            "GIS based Urban Planning, IJG 2022"
+          ],
+          "awards": "Best Paper ICCE 2021"
+        },
+        {
+          "name": "Mrs. P. Usha Rani",
+          "role": "Assistant Professor",
+          "exp": "8",
+          "qual": "M.Tech - Andhra University",
+          "dob": "22 Feb 1986",
+          "join": "01 Jun 2016",
+          "email": "usha.rani@nsrit.edu.in",
+          "phone": "9845034567",
+          "subjects": [
+            "Environmental Engineering",
+            "Water Supply",
+            "Waste Management",
+            "Water Resources"
+          ],
+          "pubs": [
+            "Wastewater Treatment using Biofilters, IJEE 2022"
+          ],
+          "awards": "Best Teacher 2022"
+        },
+        {
+          "name": "Dr. K. Nagendra Prasad",
+          "role": "Associate Professor",
+          "exp": "16",
+          "qual": "PhD - JNTUH Hyderabad",
+          "dob": "11 May 1978",
+          "join": "20 Aug 2008",
+          "email": "nagendra.prasad@nsrit.edu.in",
+          "phone": "9845045678",
+          "subjects": [
+            "Soil Mechanics",
+            "Geotechnical Engineering",
+            "Pile Foundation",
+            "Ground Improvement"
+          ],
+          "pubs": [
+            "Soft Soil Stabilization Techniques, Elsevier 2023",
+            "Pile Load Capacity Analysis, Springer 2021"
+          ],
+          "awards": "Research Grant DST 2021"
+        },
+        {
+          "name": "Mr. M. Sai Krishna",
+          "role": "Assistant Professor",
+          "exp": "6",
+          "qual": "M.Tech - JNTU Kakinada",
+          "dob": "28 Aug 1988",
+          "join": "01 Aug 2018",
+          "email": "sai.krishna@nsrit.edu.in",
+          "phone": "9845056789",
+          "subjects": [
+            "Construction Management",
+            "Building Materials",
+            "Project Planning",
+            "AutoCAD"
+          ],
+          "pubs": [
+            "BIM for Construction Project Management, IJCM 2023"
+          ],
+          "awards": "Innovation Award 2022"
+        },
+        {
+          "name": "Mrs. A. Padma",
+          "role": "Assistant Professor",
+          "exp": "4",
+          "qual": "M.Tech - Andhra University",
+          "dob": "14 Mar 1992",
+          "join": "01 Jul 2020",
+          "email": "padma.a@nsrit.edu.in",
+          "phone": "9845067890",
+          "subjects": [
+            "Fluid Mechanics",
+            "Hydraulics",
+            "Open Channel Flow",
+            "Irrigation Engineering"
+          ],
+          "pubs": [
+            "Canal Irrigation Efficiency Study, IJWRD 2023"
+          ],
+          "awards": "Best New Faculty 2021"
+        }
+      ],
+      "hod": "Dr. K. Ramesh Babu",
+      "intake": "60",
+      "faculty_count": "11",
+      "placement": "85%"
+    },
+    "it": {
+      "title": "🧪 Information Technology",
+      "dept": "IT Department",
+      "stats": [
+        {
+          "num": "60",
+          "lbl": "Intake"
+        },
+        {
+          "num": "12",
+          "lbl": "Faculty"
+        },
+        {
+          "num": "94%",
+          "lbl": "Placement"
+        }
+      ],
+      "faculty": [
+        {
+          "name": "Dr. T. Siva Rama Krishna",
+          "role": "Professor & HOD",
+          "exp": "18",
+          "qual": "PhD - JNTUH Hyderabad",
+          "dob": "25 Mar 1976",
+          "join": "01 Jul 2008",
+          "email": "siva.rama@nsrit.edu.in",
+          "phone": "9843012345",
+          "subjects": [
+            "Software Engineering",
+            "Cloud Computing",
+            "DevOps",
+            "Agile Methodologies"
+          ],
+          "pubs": [
+            "DevOps Practices for Enterprise Software, IEEE SW 2022",
+            "Microservices Architecture Patterns, Springer 2021"
+          ],
+          "awards": "Best Faculty 2021; NASSCOM Recognition 2020"
+        },
+        {
+          "name": "Mrs. K. Swapna",
+          "role": "Associate Professor",
+          "exp": "12",
+          "qual": "M.Tech - NIT Warangal",
+          "dob": "18 Jul 1982",
+          "join": "10 Feb 2012",
+          "email": "swapna.k@nsrit.edu.in",
+          "phone": "9843023456",
+          "subjects": [
+            "Web Development",
+            "React.js",
+            "Node.js",
+            "UI/UX Design"
+          ],
+          "pubs": [
+            "Progressive Web Apps for E-Commerce, IJWIS 2022"
+          ],
+          "awards": "Best Paper ICCIT 2021"
+        },
+        {
+          "name": "Mr. V. Ajay Kumar",
+          "role": "Assistant Professor",
+          "exp": "8",
+          "qual": "M.Tech - Andhra University",
+          "dob": "10 Nov 1986",
+          "join": "01 Jul 2016",
+          "email": "ajay.kumar@nsrit.edu.in",
+          "phone": "9843034567",
+          "subjects": [
+            "Python Programming",
+            "Data Science",
+            "Machine Learning",
+            "Data Visualization"
+          ],
+          "pubs": [
+            "Predictive Analytics for Student Performance, IJCSE 2022"
+          ],
+          "awards": "Best Teacher 2022"
+        },
+        {
+          "name": "Dr. B. Naga Raju",
+          "role": "Associate Professor",
+          "exp": "14",
+          "qual": "PhD - Andhra University",
+          "dob": "05 Feb 1980",
+          "join": "15 Aug 2010",
+          "email": "naga.raju@nsrit.edu.in",
+          "phone": "9843045678",
+          "subjects": [
+            "Network Security",
+            "Cryptography",
+            "Ethical Hacking",
+            "Digital Forensics"
+          ],
+          "pubs": [
+            "Cyber Threat Intelligence using ML, IEEE SP 2022",
+            "Intrusion Detection in IoT Networks, Elsevier 2021"
+          ],
+          "awards": "Research Grant SERB 2022"
+        },
+        {
+          "name": "Mrs. P. Meghana",
+          "role": "Assistant Professor",
+          "exp": "6",
+          "qual": "M.Tech - JNTU Kakinada",
+          "dob": "22 Sep 1988",
+          "join": "01 Aug 2018",
+          "email": "meghana.p@nsrit.edu.in",
+          "phone": "9843056789",
+          "subjects": [
+            "Database Systems",
+            "MongoDB",
+            "SQL Server",
+            "Data Warehousing"
+          ],
+          "pubs": [
+            "NoSQL vs SQL Performance Analysis, IJDMS 2022"
+          ],
+          "awards": "Innovation Award 2021"
+        },
+        {
+          "name": "Mr. S. Hemanth",
+          "role": "Assistant Professor",
+          "exp": "4",
+          "qual": "M.Tech - VIT Vellore",
+          "dob": "08 Jun 1992",
+          "join": "01 Jul 2020",
+          "email": "hemanth.s@nsrit.edu.in",
+          "phone": "9843067890",
+          "subjects": [
+            "Mobile App Development",
+            "Flutter",
+            "Android",
+            "iOS Development"
+          ],
+          "pubs": [
+            "Cross Platform App Development Survey, IJMCA 2023"
+          ],
+          "awards": "Best New Faculty 2021"
+        }
+      ],
+      "intake": "60",
+      "faculty_count": "12",
+      "placement": "94%",
+      "hod": "Dr. T. Siva Rama Krishna"
+    }
+  }
+}
